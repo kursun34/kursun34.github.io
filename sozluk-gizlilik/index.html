@@ -60,19 +60,24 @@
 
   <p class="logo">YAVERİM SÖZLÜK</p>
   <h1>Gizlilik Politikası</h1>
-  <p class="tarih">Son güncelleme: 31 Ekim 2026</p>
+  <p class="tarih">Son güncelleme: 8 Aralık 2026</p>
 
   <div class="ozet">
     <p><strong>Kısa özet:</strong> Yaverim Sözlük hesap istemez; reklam, analitik ve
     izleme içermez. Favorileriniz ve arama geçmişiniz yalnızca telefonunuzda kalır.
     Yalnızca çevrimiçi çeviri ya da telaffuz kullandığınızda, aradığınız
-    <em>kelime</em> aşağıda adı geçen sözlük servislerine gönderilir.</p>
+    <em>kelime</em> aşağıda adı geçen sözlük ve ses servislerine gönderilir. Bir sınıfa
+    katılırsanız cevaplarınız sınıf toplamına anonim olarak eklenir. Öğretmeniniz size
+    kişisel kod verdiyse ve bu kodu girerseniz, öğretmeniniz günlük doğru ve yanlış
+    sayılarınızı görür (3. madde).</p>
   </div>
 
   <h2>1. Telefonda tutulan bilgiler</h2>
   <ul>
     <li><strong>Arama geçmişi:</strong> son 20 arama.</li>
     <li><strong>Favoriler:</strong> yıldızla işaretlediğiniz kelimeler.</li>
+    <li><strong>Telaffuz sesleri:</strong> Google sesiyle dinlediğiniz kelimelerin ses dosyaları
+    (internetsiz de dinleyebilmeniz için).</li>
   </ul>
   <p>Bu bilgiler uygulamanın telefondaki kendi alanında saklanır. Geliştiriciye ya da
   herhangi bir sunucuya gönderilmez. Sözlüğün kendisi uygulamanın içindedir; normal
@@ -81,20 +86,32 @@
   diğer uygulamalarda olduğu gibi favori ve geçmiş listelerini de kendi Google
   Hesabınıza ait yedeğe dâhil edebilir. Bu yedek Google ile sizin aranızdadır;
   geliştiricinin erişimi yoktur.</p>
+  <p><strong>iPhone'da:</strong> iCloud Yedekleme açıksa iOS, favori ve geçmiş listelerini,
+  setlerinizi ve çalışma ilerlemenizi kendi iCloud hesabınıza ait yedeğe dâhil eder; telefonu
+  yedekten geri yüklerseniz bu bilgiler geri gelir. Bu yedek Apple ile sizin aranızdadır;
+  geliştiricinin erişimi yoktur. Telaffuz sesleri yedeğe girmez, önbellekte tutulur; telefonda
+  yer azalınca sistem bunları silebilir, gerektiğinde yeniden indirilir.</p>
 
   <h2>2. İnternete giden bilgiler</h2>
-  <p>Uygulama iki durumda internete bağlanır. Her ikisinde de gönderilen tek içerik
-  aradığınız kelime ya da ifadedir:</p>
+  <p>Sınıf özelliği (3. madde) dışında uygulama iki durumda internete bağlanır. Her ikisinde
+  de gönderilen tek içerik aradığınız kelime ya da ifadedir:</p>
   <ul>
     <li><strong>Çevrimiçi çeviri:</strong> Aradığınız kelime telefondaki sözlükte hiç
     yoksa ve arama tuşuna basarsanız, kelime Türkçe karşılığı için
     <a href="https://mymemory.translated.net/">MyMemory</a> çeviri servisine,
     İngilizce tanımı için <a href="https://dictionaryapi.dev/">Free Dictionary API</a>
     servisine gönderilir.</li>
-    <li><strong>Telaffuz:</strong> US / UK düğmesine bastığınızda, kelimenin ses kaydını
-    bulmak için kelime Free Dictionary API'ye gönderilir ve ses kaydı oradan
-    (Wikimedia Commons kaynaklı) indirilir. Kayıt yoksa ya da internet yoksa, kelimeyi
-    telefonunuzun kendi ses motoru okur.</li>
+    <li><strong>Telaffuz:</strong> US / UK düğmesine bastığınızda, insan sesiyle yapılmış
+    bir kaydını bulmak için kelime <a href="https://en.wiktionary.org/">Vikisözlük</a>'e
+    (Wiktionary) gönderilir ve kayıt Wikimedia Commons'tan indirilir. Kayıt yoksa kelime,
+    Yaverim Sözlük'ün Cloudflare üzerinde çalışan ses sunucusu aracılığıyla
+    <a href="https://cloud.google.com/text-to-speech">Google Cloud Text-to-Speech</a>
+    servisine gönderilir ve okunuşu oradan gelir; bu ses, kelimeyi sonra internetsiz de
+    dinleyebilmeniz için telefonunuza kaydedilir. Google'a giden istek ses sunucusundan
+    çıkar; telefonunuzun IP adresi Google'a ulaşmaz. Ses sunucusu, sonraki istekler
+    Google'a gitmesin diye kelimenin sesini saklar; isteğin kimden geldiğine dair kayıt
+    tutmaz. Bunlar çalışmazsa ya da internet yoksa kelimeyi telefonunuzun kendi ses
+    motoru okur.</li>
   </ul>
   <p>Bu isteklerle adınız, hesap bilginiz, konumunuz ya da cihaz kimliğiniz
   <em>gönderilmez</em>. Her internet bağlantısında olduğu gibi bu servisler isteğin
@@ -103,38 +120,84 @@
   <p>Bu servisleri hiç kullanmak istemezseniz, sonucu telefondaki sözlükte çıkan
   kelimelerle yetinebilir ve telaffuz düğmelerine internet kapalıyken basabilirsiniz.</p>
 
-  <h2>3. İzinler</h2>
+  <h2>3. Sınıflar ve öğretmen takibi</h2>
+  <p>Öğretmenler sınıf açıp kelime setlerini sınıfa yayınlayabilir. Sınıf verileri Yaverim
+  Sözlük'ün Cloudflare üzerinde (Avrupa bölgesi) çalışan sınıf sunucusunda tutulur.</p>
+  <ul>
+    <li><strong>Sınıfa katılan öğrenci:</strong> Ad, numara ya da e-posta sorulmaz. Sınıf
+    setlerindeki cevaplar kelime başına günlük toplam olarak sınıfın anonim sonuçlarına
+    eklenir. Günlük katılım, her gün yenilenen rastgele bir jetonla sayılır; farklı günler
+    aynı kişiye bağlanamaz.</li>
+    <li><strong>Kişisel kod (isteğe bağlı):</strong> Öğretmen, velisinin onayını aldığı
+    öğrenciye kişisel kod verebilir. Kod girilirse o öğrencinin günlük doğru ve yanlış
+    sayısı bu kodla sunucuda tutulur ve yalnızca sınıfın öğretmeni görür. Kod ad ya da
+    numara içermez; ancak öğretmen kodu öğrenciyle eşleyebildiği için bu kayıt kişisel
+    veri sayılır. Hangi kelimede ne cevap verildiği ve çalışma süresi bu kayda girmez.</li>
+    <li><strong>Gönderim kimliği:</strong> Bağlantı kopunca aynı cevapların iki kez sayılmaması
+    için her gönderime rastgele bir kimlik eklenir. Bu kimlik cihaza ya da kişiye bağlanmaz,
+    35 gün sonra ya da sınıf silinince silinir.</li>
+    <li><strong>Saklama:</strong> Kişisel günlük kayıtlar 35 gün sonra kendiliğinden silinir.
+    Sınıfın anonim sonuçları ise 400 gün sonra ya da sınıf silinince silinir.</li>
+    <li><strong>Öğrenci adları:</strong> Öğretmenin sınıf listesi, öğretmenin telefonundaki
+    Yaverim Okul Otomasyon uygulamasından ekranda gösterilmek üzere okunur. Adlar Yaverim
+    Sözlük'e kaydedilmez ve sunucuya gönderilmez.</li>
+  </ul>
+
+  <h2>3a. Rakip Bul (kelime yarışı)</h2>
+  <p>Rakip Bul ile aynı seti seçen biriyle gerçek zamanlı kelime yarışı yapılabilir. Yarış uygulamanın
+  kendi sınıf sunucusundan (Cloudflare) yürütülür.</p>
+  <ul>
+    <li><strong>Sınıf ve arkadaş yarışı:</strong> Öğrencinin yazdığı görünen ad (adı ya da okul numarası) yalnızca
+    telefonunda saklanır ve yalnızca o yarış sırasında rakibine iletilir; sunucuda kaydedilmez, sıralamada yer almaz.</li>
+    <li><strong>Herkesle yarış — takma ad:</strong> Tanımadığı kişilerle yarışta yalnızca uygulamanın hazır listesinden oluşturulan bir takma ad
+    (ör. "Hızlı Baykuş 27") görünür. Ad, okul numarası, fotoğraf ya da serbest yazı gönderilmez; yarışta
+    mesajlaşma yoktur, yalnızca hazır emoji tepkileri vardır.</li>
+    <li><strong>Cihaz jetonu:</strong> Haftalık sıralamada puanları toplamak için telefon rastgele bir jeton
+    üretir; sunucuda yalnızca bu jetonun geri döndürülemez özeti tutulur. Jeton kişiyi ya da cihazı tanımlamaz.
+    Seçilen takma ad, aynı adın iki kişide olmaması için bu özetle birlikte saklanır ve 90 gün yarışılmazsa silinir.</li>
+    <li><strong>Saklanan bilgiler (Herkesle):</strong> Takma ad, puan, galibiyet sayısı ve yarışta her sorunun cevaplanma
+    süresi ile doğru/yanlış bilgisi. Bu yarış kayıtları, rakip bulunamadığında başka oyunculara "kayıtlı rakip"
+    olarak oynatılabilir (yalnızca takma adla). Yarış kayıtları 30 gün, haftalık puanlar 5 hafta sonra silinir.</li>
+    <li><strong>Eşleşme:</strong> Varsayılan olarak yalnızca aynı sınıftakilerle ya da arkadaş koduyla eşleşilir.
+    Tanımadığı kişilerle eşleşmek ("Herkesle") kullanıcı açıkça açmadıkça kapalıdır.</li>
+  </ul>
+
+  <h2>4. İzinler</h2>
   <p>Uygulama yalnızca <strong>internet</strong> erişimi ister (yukarıdaki çevrimiçi
-  çeviri ve telaffuz için). Mikrofon, kamera, konum, rehber, fotoğraf ya da dosya
+  çeviri, telaffuz ve sınıf özelliği için). Mikrofon, kamera, konum, rehber, fotoğraf ya da dosya
   izni istemez.</p>
 
-  <h2>4. Üçüncü taraflar</h2>
+  <h2>5. Üçüncü taraflar</h2>
   <p>Yaverim Sözlük reklam ağı, analitik aracı ya da izleme teknolojisi içermez.
-  Sizi tanımlayan bir kimlik üretmez. 2. maddedeki iki sözlük servisi dışında hiçbir
-  üçüncü tarafa bilgi göndermez.</p>
+  Öğretmenin verdiği kişisel kod ve Rakip Bul'un rastgele cihaz jetonu (3a) dışında sizi tanımlayan bir kimlik üretmez. 2. ve 3.
+  maddelerde adı geçen servisler dışında hiçbir üçüncü tarafa bilgi göndermez.</p>
 
-  <h2>5. Çocuklar</h2>
+  <h2>6. Çocuklar</h2>
   <p>Uygulama genel kitleye yönelik bir sözlüktür; 13 yaşın altındaki çocuklara
-  yönelik değildir ve kimseden bilerek kişisel bilgi toplamaz.</p>
+  yönelik değildir. Kişisel kod dışında kimseden bilerek kişisel bilgi toplamaz; kişisel
+  kod öğretmen tarafından velinin onayıyla verilir ve kullanılması zorunlu değildir.</p>
 
-  <h2>6. Bilgilerinizi silme</h2>
+  <h2>7. Bilgilerinizi silme</h2>
   <ul>
     <li><strong>Geçmiş</strong> sekmesindeki <strong>Temizle</strong> düğmesi arama geçmişini siler.</li>
     <li>Yıldıza yeniden dokunmak kelimeyi favorilerden çıkarır.</li>
     <li>Uygulamayı telefondan silmek, uygulamanın tuttuğu bütün bilgileri siler.</li>
+    <li>Öğrenci SETLER ekranından kişisel kodunu kaldırabilir; bundan sonraki çalışmaları
+    kişisel olarak görünmez.</li>
+    <li>Öğretmen takibi kapatınca ya da sınıfı silince öğrencinin kişisel günlük kayıtları
+    sunucudan hemen silinir. Veli ya da öğrenci bunu öğretmenden isteyebilir.</li>
   </ul>
-  <p>Geliştiricide sizinle ilgili silinecek bir kayıt bulunmaz, çünkü hiçbir kayıt
-  tutulmaz.</p>
+  <p>Kişisel kod kullanılmadıysa geliştiricide sizinle ilgili silinecek bir kayıt bulunmaz.</p>
 
-  <h2>7. Sözlük verisinin kaynağı</h2>
+  <h2>8. Sözlük verisinin kaynağı</h2>
   <p>Telefondaki sözlük verisinin büyük bölümü Vikisözlük'ten (Wiktionary) alınmıştır
   ve <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
   lisansıyla kullanılır.</p>
 
-  <h2>8. Değişiklikler</h2>
+  <h2>9. Değişiklikler</h2>
   <p>Bu politika değişirse bu sayfa güncellenir ve yukarıdaki tarih yenilenir.</p>
 
-  <h2>9. Geliştirici ve iletişim</h2>
+  <h2>10. Geliştirici ve iletişim</h2>
   <p>Yaverim Sözlük'ün geliştiricisi <strong>Aysen Kursun</strong>'dur. Gizlilikle
   ilgili sorularınız ve talepleriniz için:
   <a href="mailto:aysenkursun07@gmail.com">aysenkursun07@gmail.com</a></p>
@@ -145,26 +208,63 @@
     tracking.</strong> Search history (last 20 searches) and favorites are stored only
     on the device, inside the app's own storage. If Google backup is enabled, Android
     may include them in the user's own Google Account backup; the developer has no
-    access to it.</p>
+    access to it. On iPhone, if iCloud Backup is on, iOS includes favorites, history, word
+    sets and study progress in the user's own iCloud backup; the developer has no access to
+    it. Saved pronunciation audio is not backed up: it is kept in the cache, which the system
+    may clear when storage runs low, and is downloaded again when needed.</p>
     <h3>What leaves the device</h3>
     <p>Normal searches run offline against the dictionary bundled in the app. Only the
     searched word is sent over the internet, in two cases: (1) when the word is not in
     the bundled dictionary and the user presses search, it is sent to the MyMemory
     translation service and to the Free Dictionary API; (2) when the user presses a
-    pronunciation button, it is sent to the Free Dictionary API to fetch a recording
-    (sourced from Wikimedia Commons), otherwise the device's own text-to-speech engine
-    is used. No name, account, location or device identifier is sent. As with any
+    pronunciation button, it is sent to Wiktionary to find a human recording (downloaded
+    from Wikimedia Commons); if there is none, it is sent through the app's own voice
+    server (running on Cloudflare) to Google Cloud Text-to-Speech, which returns the
+    spoken word, which is saved on the device so it can be replayed offline. Google
+    receives the request from the voice server, not from the user's
+    device. The voice server stores the audio so later requests do not reach Google and
+    keeps no record of who asked. If none of these work or the device is offline, the
+    device's own text-to-speech engine is used. No name, account, location or device
+    identifier is sent. As with any
     internet request, these services can see the requesting IP address; their own
     privacy policies apply.</p>
+    <h3>Classes and teacher tracking</h3>
+    <p>Teachers can open classes and publish word sets. Class data is stored on the app's
+    own class server (Cloudflare, Europe region). Students who join a class give no name,
+    number or e-mail; their answers are added to the class's anonymous daily totals, and
+    daily participation is counted with a random token that changes every day. Each upload
+    carries a random ID so that answers are not counted twice after a dropped connection; it
+    is not linked to a device or person and is deleted after 35 days or with the class. A teacher
+    may give a personal code to a student after obtaining a parent's consent. If the student
+    enters it, that student's daily number of correct and wrong answers is stored under the
+    code and shown only to that class's teacher. The code contains no name or number, but
+    because the teacher can link it to the student it is treated as personal data. Which
+    words were answered and study time are not recorded. These personal daily records are
+    deleted automatically after 35 days, and immediately when the teacher turns tracking off
+    or deletes the class. Student names shown to the teacher are read on the teacher's phone
+    from the Yaverim school app; they are not saved in Yaverim Sözlük or sent to the server.</p>
+    <h3>Word race (Rakip Bul)</h3>
+    <p>Users can race in real time against someone who chose the same word set. Only a nickname built
+    from the app's fixed word list is shown; no name, number, photo or free text is sent and there is no
+    chat (only fixed emoji reactions). A random device token is created for the weekly leaderboard; the server
+    stores only its one-way hash; the chosen nickname is kept with that hash so that no two players share it, and is deleted after 90 days without a race. Nickname, score, wins and per-question timing/correctness are kept; a past
+    race may be replayed to another player as a clearly labelled "recorded opponent". Race records are deleted
+    after 30 days and weekly scores after 5 weeks. By default players are matched only within their class or
+    via a friend code; matching with strangers is off unless the user turns it on. In class and friend races the
+    name the student types (or their school number) is kept only on the phone and passed to the opponent during that
+    race; it is not stored on the server and there is no class leaderboard.</p>
     <h3>Permissions</h3>
     <p>Internet only. No microphone, camera, location, contacts, photos or files.</p>
     <h3>Children</h3>
     <p>The app is a general-audience dictionary and is not directed to children under
-    13.</p>
+    13. Apart from the optional personal code, it does not knowingly collect personal
+    information from anyone.</p>
     <h3>Deletion</h3>
     <p>History can be cleared in the History tab; favorites are removed by tapping the
-    star again; uninstalling the app removes all of its data. The developer holds no
-    records to delete.</p>
+    star again; uninstalling the app removes all of its data. A student can remove the
+    personal code from the Sets screen; a parent or student can ask the teacher to turn
+    tracking off, which deletes the student's personal records from the server. Without a
+    personal code the developer holds no records to delete.</p>
     <h3>Developer and contact</h3>
     <p>Yaverim Sözlük is developed by <strong>Aysen Kursun</strong>. For privacy
     questions or requests:
